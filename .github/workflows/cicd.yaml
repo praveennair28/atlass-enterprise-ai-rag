@@ -117,7 +117,7 @@ jobs:
       # CONSTRUCT DOCKER IMAGE URI
       # ----------------------------------------
 
-      - name: Construct ECR Image URI
+      - name: Construct ECR Image URI 
         id: image
         env:
           AWS_REGION: ${{ secrets.AWS_REGION }}

@@ -11,7 +11,7 @@
             "server": "dpg-dcagi1rrjlhs739u0pqg-a.oregon-postgres.render.com",
             "port": 5432,
             "driver": "PostgreSQL",
-            "name": "render postgress",
+            "name": "test",
             "database": "atlass_ai",
             "username": "atlass_pk"
         }
